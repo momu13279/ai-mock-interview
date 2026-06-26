@@ -1,0 +1,52 @@
+# Node.js / Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# Java / Backend
+backend/target/
+backend/classes/
+backend/*.class
+backend/*.jar
+backend/*.war
+*.class
+*.jar
+*.war
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp
+tmp/
+temp/
+*.tmp
+
+# H2 Database
+*.db
+*.mv.db
+*.trace.db
+
+# Logs
+*.log
+logs/
+
+# PC Build (Electron)
+PC/dist/
+
+# Submit materials
+submit/
